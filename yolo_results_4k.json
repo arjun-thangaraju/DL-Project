@@ -1,0 +1,9 @@
+{
+  "model": "YOLO",
+  "total_detections": 6151,
+  "class_counts": {
+    "Small Crater": 4917,
+    "Medium Crater": 491,
+    "Large Crater": 743
+  }
+}
